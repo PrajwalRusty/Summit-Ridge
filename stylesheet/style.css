@@ -1,0 +1,78 @@
+/* Summit Ridge Resort — site-wide styles */
+:root {
+  --navy: #14283e; --blue: #2c5877; --ice: #eaf3f8; --sky: #d7e9f4;
+  --gold: #e3b65c; --text: #253444; --muted: #617386; --white: #fff;
+  --line: #d9e3eb; --shadow: 0 12px 30px rgba(20,40,62,.12);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: var(--text); background: #f7fafc; line-height: 1.65; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--blue); }
+a:hover, a:focus { color: var(--navy); text-decoration-thickness: 2px; }
+.skip-link { position: absolute; left: -999px; top: 0; background: white; padding: .6rem; z-index: 10; }
+.skip-link:focus { left: .5rem; }
+.site-header { background: var(--navy); color: white; }
+.header-inner { max-width: 1150px; margin: auto; padding: 1rem 1.25rem; display: flex; gap: 1rem; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+.brand { color: white; text-decoration: none; font-weight: 800; letter-spacing: .04em; font-size: 1.25rem; }
+.brand span { color: var(--gold); }
+nav ul { display: flex; flex-wrap: wrap; list-style: none; padding: 0; margin: 0; gap: .25rem; }
+nav a { color: white; text-decoration: none; padding: .55rem .8rem; border-radius: 999px; display: block; }
+nav a:hover, nav a:focus, nav a[aria-current="page"] { background: rgba(255,255,255,.15); color: white; }
+.hero { min-height: 340px; display: grid; align-items: center; color: white; background: linear-gradient(120deg, rgba(12,32,53,.88), rgba(29,73,101,.35)), url("../images/mountain-banner.svg") center/cover; }
+.hero-inner { max-width: 1150px; width: 100%; margin: auto; padding: 3rem 1.25rem; }
+.hero h1 { max-width: 760px; font-size: clamp(2rem, 5vw, 3.65rem); line-height: 1.12; margin: 0 0 1rem; color: white; }
+.hero p { max-width: 650px; font-size: 1.15rem; }
+.eyebrow { text-transform: uppercase; letter-spacing: .13em; font-size: .8rem; color: var(--gold); font-weight: bold; }
+.button { display: inline-block; padding: .8rem 1.15rem; background: var(--gold); color: var(--navy); text-decoration: none; border: 0; border-radius: .4rem; font-weight: bold; cursor: pointer; }
+.button:hover, .button:focus { background: #f0cb78; color: var(--navy); transform: translateY(-1px); }
+main { max-width: 1150px; margin: auto; padding: 2.2rem 1.25rem 3rem; }
+.page-intro { max-width: 760px; margin: 0 auto 2rem; text-align: center; }
+.page-intro h1 { font-size: clamp(2rem, 4vw, 3rem); }
+h1, h2, h3 { line-height: 1.25; color: var(--navy); }
+.section-title { margin: 2.25rem 0 1rem; }
+.grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1.25rem; }
+.card { background: white; border: 1px solid var(--line); border-radius: .85rem; overflow: hidden; box-shadow: var(--shadow); }
+.card img { width: 100%; height: 205px; object-fit: cover; background: var(--ice); }
+.card-content { padding: 1.1rem; }
+.card-content h3, .card-content h2 { margin-top: 0; }
+.feature { display: grid; grid-template-columns: 1.05fr 1fr; align-items: center; gap: 2rem; margin: 2rem 0; }
+.feature img { border-radius: .9rem; box-shadow: var(--shadow); }
+.callout { background: var(--ice); padding: 1.25rem; border-left: 4px solid var(--gold); border-radius: .5rem; }
+table { width: 100%; border-collapse: collapse; background: white; margin: 1rem 0; }
+th, td { text-align: left; padding: .8rem; border-bottom: 1px solid var(--line); }
+th { background: var(--navy); color: white; }
+.form-wrap { max-width: 820px; margin: auto; background: white; padding: 1.5rem; border-radius: .9rem; box-shadow: var(--shadow); }
+form { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.form-field { display: flex; flex-direction: column; gap: .35rem; }
+.form-field.full { grid-column: 1 / -1; }
+label { font-weight: 700; }
+input, select, textarea { width: 100%; font: inherit; padding: .7rem; border: 1px solid #9eb1c2; border-radius: .4rem; background: white; color: var(--text); }
+input:focus, select:focus, textarea:focus { outline: 3px solid rgba(44,88,119,.2); border-color: var(--blue); }
+input:valid:not(:placeholder-shown) { border-color: #4c936e; }
+input:invalid:not(:placeholder-shown) { border-color: #b54a4a; }
+textarea { min-height: 150px; resize: vertical; }
+.form-actions { display: flex; flex-wrap: wrap; gap: .7rem; }
+.secondary { background: #e5edf3; }
+.services-list { padding-left: 1.5rem; }
+.services-list > li { margin: 1.25rem 0; padding: 1rem; background: white; border: 1px solid var(--line); border-radius: .8rem; box-shadow: var(--shadow); }
+.services-list h2 { margin: 0 0 .6rem; }
+.services-list ul { padding-left: 1.3rem; }
+.service-icon { width: 62px; height: 62px; float: left; margin: 0 .9rem .5rem 0; }
+.notice { font-size: .95rem; color: var(--muted); }
+.site-footer { background: var(--navy); color: white; padding: 1.5rem 1.25rem; }
+.footer-inner { max-width: 1150px; margin: auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; }
+.site-footer a { color: #d8e8f5; }
+.footer-inner p { margin: .25rem 0; }
+@media (max-width: 850px) { .grid { grid-template-columns: repeat(2, minmax(0,1fr)); } .feature { grid-template-columns: 1fr; } }
+@media (max-width: 640px) {
+  .header-inner { align-items: flex-start; flex-direction: column; }
+  nav ul { gap: .15rem; }
+  nav a { padding: .45rem .55rem; font-size: .95rem; }
+  .hero { min-height: 280px; }
+  .grid { grid-template-columns: 1fr; }
+  form { grid-template-columns: 1fr; }
+  .form-field.full { grid-column: auto; }
+  main { padding-top: 1.5rem; }
+  .card img { height: 190px; }
+}
